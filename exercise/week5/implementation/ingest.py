@@ -8,7 +8,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 
 from dotenv import load_dotenv
 
-MODEL = "gpt-6-luna"
+MODEL = "claude-haiku-5-5"
 
 DB_NAME = str(Path(__file__).parent.parent / "vector_db")
 KNOWLEDGE_BASE = str(Path(__file__).parent.parent / "knowledge-base")
